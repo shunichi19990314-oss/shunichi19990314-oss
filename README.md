@@ -4,17 +4,17 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1300&color=00E5FF&center=true&vCenter=true&random=false&width=640&lines=%24+whoami%3Bnocloud-labs%3B%F0%9F%9A%80+%E3%82%B3%E3%83%BC%E3%83%89%E3%82%92%E6%9B%B8%E3%81%8F%E3%80%82%E3%83%87%E3%83%97%E3%83%AD%E3%82%A4%E3%81%99%E3%82%8B%E3%80%82%E3%81%BE%E3%81%9F%E6%9B%B8%E3%81%8F%E3%80%82%3BJavaScript+%2F+Node.js+%2F+Web%3BCode+%E2%86%92+Ship+%E2%86%92+Repeat+%E2%9A%A1)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1300&color=00E5FF&center=true&vCenter=true&random=false&width=640&lines=%24%20whoami%3Bnocloud-labs;%F0%9F%9A%80%20Write%20code.%20Deploy.%20Write%20code%20again.;JavaScript%20%2F%20Node.js%20%2F%20Web;Code%20%E2%86%92%20Ship%20%E2%86%92%20Repeat%20%E2%9A%A1)](https://git.io/typing-svg)
 
 </div>
 
 ---
 
-## 👨‍💻 自己紹介 / About Me
+## 👨‍💻 About Me
 
-- 🌏 **Web をつくる人。OSS を愛する人。** — a builder of web things, in love with open source
-- 🛠 **JavaScript / Node.js が主戦場**。プロキシ Web アプリやクラウドデプロイ(Railway)で遊んでいます
-- 🔁 作って、壊して、学ぶ。その繰り返しが最高に楽しい — *Build. Break. Learn. Repeat.*
+- 🌏 **A builder of web things, in love with open source**
+- 🛠 **JavaScript / Node.js is my home turf** — I play with proxy web apps and cloud deployments (Railway, Render, Cloudflare)
+- 🔁 Build. Break. Learn. Repeat. — *that's the whole game*
 - 🚀 Motto: **"Move fast and ship things."**
 
 ```ts
@@ -25,21 +25,19 @@ const nocloud = {
 };
 ```
 
-## 🚀 Projects / 制作物
+## 🚀 Projects
 
-- 🔊 **[OpenSCQ30 Web](https://github.com/shunichi19990314-oss/openscq30-web)** — デスクトップ用OSSイコライザをブラウザへ移植。Web Serial から Bluetooth RFCOMM を直接話し、Soundcore P30i を操作
+- 🔊 **[OpenSCQ30 Web](https://github.com/shunichi19990314-oss/openscq30-web)** — A port of the OpenSCQ30 desktop equalizer to the browser. Talks Bluetooth RFCOMM directly over Web Serial to control the Soundcore P30i (A3959)
+- 🔌 **[Web Serial Console](https://github.com/shunichi19990314-oss/web-serial-console)** — A serial terminal that runs in your browser. Connects to Arduino / ESP32 / Bluetooth SPP via the Web Serial API, with hex/ASCII views, macros, log export, and a built-in simulator
+- 📊 **[X Trends Dashboard](https://github.com/shunichi19990314-oss/x-trends)** — Visualizes X (Twitter) trends by region (FastAPI + SQLite), with history, trend charts, region comparison, and keyword notifications
+- 📑 **[Local PDF Toolkit](https://github.com/shunichi19990314-oss/local-pdf-toolkit)** — A PDF editor that runs entirely in your browser. Merge, extract, delete, and rotate pages with zero uploads (pdf-lib + pdf.js, offline-capable PWA)
+- ⬇️ **[YouTube Downloader](https://github.com/shunichi19990314-oss/youtube-downloader)** — A self-hosted downloader running on Railway (FastAPI + yt-dlp + ffmpeg + Deno), with async jobs and Range streaming
+- 📺 **[WeTube](https://github.com/shunichi19990314-oss/wetube)** — A YouTube-style self-hosted client written from scratch with Node SSR + vanilla JS. Search, watch, Shorts, and live chat
+- 🎮 **[Sky Cores](https://github.com/shunichi19990314-oss/blockhaven-wildcraft)** — A 3D platformer built with three.js + Rapier. Run, jump, and dash across floating islands, collect energy cores, and dodge patrol drones
+- 🎮 **[GeForce NOW Proxy](https://github.com/shunichi19990314-oss/GeForce)** — A web reverse proxy for opening GeForce NOW in the browser (Express + http-proxy-middleware)
+- 📸 **[Instagram Proxy](https://github.com/shunichi19990314-oss/instagram)** — A reverse proxy for browsing Instagram through your own deployment. Runs on Render / Railway / Cloudflare Workers
 
-- 🔌 **[Web Serial Console](https://github.com/shunichi19990314-oss/web-serial-console)** — ブラウザで動くシリアルターミナル。Web Serial API で Arduino / ESP32 / Bluetooth SPP に接続。Hex/ASCII 表示・マクロ・ログ出力・シミュレーター内蔵
-- 📊 **[X Trends Dashboard](https://github.com/shunichi19990314-oss/x-trends)** — X (Twitter) の地域別トレンドを可視化 (FastAPI + SQLite)。履歴・推移グラフ・地域比較・キーワード通知
-
-- 📑 **[Local PDF Toolkit](https://github.com/shunichi19990314-oss/local-pdf-toolkit)** — ブラウザ内で完結するPDF編集ツール。結合・抽出・削除・回転をアップロードなしで処理(pdf-lib + pdf.js・オフライン対応PWA)
-- ⬇️ **[YouTube Downloader](https://github.com/shunichi19990314-oss/youtube-downloader)** — Railway で動くセルフホストダウンローダ (FastAPI + yt-dlp + ffmpeg + Deno)。非同期ジョブ & Range 配信
-- 📺 **[WeTube](https://github.com/shunichi19990314-oss/wetube)** — Node SSR + vanilla JS でゼロから書いた YouTube 風セルフホストクライアント。検索 / 視聴 / Shorts / ライブチャットまで
-- 🎮 **[Sky Cores](https://github.com/shunichi19990314-oss/blockhaven-wildcraft)** — three.js + Rapier 製 3D プラットフォーマー。浮遊島を駆け抜け、エナジーコアを集めてパトロールドローンをかわす
-- 🎮 **[GeForce NOW Proxy](https://github.com/shunichi19990314-oss/GeForce)** — GeForce NOW をブラウザで開くための Web リバースプロキシ (Express + http-proxy-middleware)
-- 📸 **[Instagram Proxy](https://github.com/shunichi19990314-oss/instagram)** — Instagram を自分のデプロイ経由で開くリバースプロキシ。Render / Railway / Cloudflare Workers 対応
-
-## 🛠 技術スタック / Tech Stack
+## 🛠 Tech Stack
 
 <div align="center">
 
@@ -93,9 +91,9 @@ const nocloud = {
 
 <div align="center">
 
-### ⭐ Thanks for visiting! / 見てくれてありがとう ⭐
+### ⭐ Thanks for visiting! ⭐
 
-新作はすぐ公開されます。フォローして最新の制作をお見逃しなく 🔔
+New projects ship often — follow along so you don't miss the next one 🔔
 
 [![Follow](https://img.shields.io/github/followers/shunichi19990314-oss?label=Follow%20%40shunichi19990314-oss&style=social)](https://github.com/shunichi19990314-oss)
 
