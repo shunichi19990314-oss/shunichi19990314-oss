@@ -35,6 +35,9 @@ const nocloud = {
 - 📑 **[Local PDF Toolkit](https://github.com/shunichi19990314-oss/local-pdf-toolkit)** — A PDF editor that runs entirely in your browser. Merge, extract, delete, and rotate pages with zero uploads (pdf-lib + pdf.js, offline-capable PWA)
 - 🎮 **[OpenNOW Web](https://github.com/shunichi19990314-oss/OpenNOW-web)** - Browser-native cloud gaming client (OpenNOW / GeForce NOW) with WebRTC streaming
 - 🎮 **[Sky Cores](https://github.com/shunichi19990314-oss/blockhaven-wildcraft)** — A 3D platformer built with three.js + Rapier. Run, jump, and dash across floating islands, collect energy cores, and dodge patrol drones
+- 🔵 **[Web Bluetooth Scanner](https://github.com/shunichi19990314-oss/web-bluetooth-scanner)** — Scan, inspect and log nearby BLE devices entirely in the browser with the Web Bluetooth API. GATT service explorer, JSON/CSV export, built-in simulator
+- 📡 **[WebRTC Diagnostics](https://github.com/shunichi19990314-oss/webrtc-diagnostics)** — Browser-based WebRTC diagnostics (ICE/NAT estimate, loopback getStats, data-channel latency & throughput) — a successor to test.webrtc.org
+- 🖼️ **[Browser Image Tools](https://github.com/shunichi19990314-oss/browser-image-tools)** — Convert, resize and compress images entirely in the browser (PNG/JPEG/WebP, batch processing, EXIF stripping)
 
 ## 🛠 Tech Stack
 
