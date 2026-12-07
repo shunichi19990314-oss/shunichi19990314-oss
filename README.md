@@ -45,6 +45,7 @@ const nocloud = {
 - 🔌 **[WebUSB Explorer](https://github.com/shunichi19990314-oss/web-usb-explorer)** — Inspect USB devices, descriptors and endpoints live in the browser (WebUSB API). Configuration tree, transfer tests, JSON/CSV export, built-in simulator
 - 🎮 **[Web Gamepad Tester](https://github.com/shunichi19990314-oss/web-gamepad-tester)** — Test any gamepad in your browser (Gamepad API). Live buttons, stick deflection with deadzone calibration, rumble test, input recording, JSON/CSV export, built-in simulator
 - ⌨️ **[Web Keyboard Tester](https://github.com/shunichi19990314-oss/web-keyboard-tester)** — Test any keyboard in your browser. Key coverage map, rollover & ghosting detection, input latency and hold-time measurement, JSON/CSV export, built-in simulator
+- 🎥 **[Web Camera Tester](https://github.com/shunichi19990314-oss/web-camera-tester)** — Test your webcam & microphone in the browser (getUserMedia). Real resolution, live FPS & jitter, mic level in dBFS, snapshot, JSON/CSV report, built-in simulator
 
 ## 🛠 Tech Stack
 
@@ -109,4 +110,5 @@ New projects ship often — follow along so you don't miss the next one 🔔
 **"Talk is cheap. Show me the code."** — Linus Torvalds
 
 </div>
+
 
