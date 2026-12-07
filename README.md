@@ -33,6 +33,7 @@ const nocloud = {
 - 🔌 **[Web Serial Console](https://github.com/shunichi19990314-oss/web-serial-console)** — A serial terminal that runs in your browser. Connects to Arduino / ESP32 / Bluetooth SPP via the Web Serial API, with hex/ASCII views, macros, log export, and a built-in simulator
 - 📊 **[X Trends Dashboard](https://github.com/shunichi19990314-oss/x-trends)** — Visualizes X (Twitter) trends by region (FastAPI + SQLite), with history, trend charts, region comparison, and keyword notifications
 - 📑 **[Local PDF Toolkit](https://github.com/shunichi19990314-oss/local-pdf-toolkit)** — A PDF editor that runs entirely in your browser. Merge, extract, delete, and rotate pages with zero uploads (pdf-lib + pdf.js, offline-capable PWA)
+- 🎮 **[OpenNOW Web](https://github.com/shunichi19990314-oss/OpenNOW-web)** - Browser-native cloud gaming client (OpenNOW / GeForce NOW) with WebRTC streaming
 - 🎮 **[Sky Cores](https://github.com/shunichi19990314-oss/blockhaven-wildcraft)** — A 3D platformer built with three.js + Rapier. Run, jump, and dash across floating islands, collect energy cores, and dodge patrol drones
 
 ## 🛠 Tech Stack
