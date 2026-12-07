@@ -31,11 +31,7 @@ const nocloud = {
 - 🔌 **[Web Serial Console](https://github.com/shunichi19990314-oss/web-serial-console)** — A serial terminal that runs in your browser. Connects to Arduino / ESP32 / Bluetooth SPP via the Web Serial API, with hex/ASCII views, macros, log export, and a built-in simulator
 - 📊 **[X Trends Dashboard](https://github.com/shunichi19990314-oss/x-trends)** — Visualizes X (Twitter) trends by region (FastAPI + SQLite), with history, trend charts, region comparison, and keyword notifications
 - 📑 **[Local PDF Toolkit](https://github.com/shunichi19990314-oss/local-pdf-toolkit)** — A PDF editor that runs entirely in your browser. Merge, extract, delete, and rotate pages with zero uploads (pdf-lib + pdf.js, offline-capable PWA)
-- ⬇️ **[YouTube Downloader](https://github.com/shunichi19990314-oss/youtube-downloader)** — A self-hosted downloader running on Railway (FastAPI + yt-dlp + ffmpeg + Deno), with async jobs and Range streaming
-- 📺 **[WeTube](https://github.com/shunichi19990314-oss/wetube)** — A YouTube-style self-hosted client written from scratch with Node SSR + vanilla JS. Search, watch, Shorts, and live chat
 - 🎮 **[Sky Cores](https://github.com/shunichi19990314-oss/blockhaven-wildcraft)** — A 3D platformer built with three.js + Rapier. Run, jump, and dash across floating islands, collect energy cores, and dodge patrol drones
-- 🎮 **[GeForce NOW Proxy](https://github.com/shunichi19990314-oss/GeForce)** — A web reverse proxy for opening GeForce NOW in the browser (Express + http-proxy-middleware)
-- 📸 **[Instagram Proxy](https://github.com/shunichi19990314-oss/instagram)** — A reverse proxy for browsing Instagram through your own deployment. Runs on Render / Railway / Cloudflare Workers
 
 ## 🛠 Tech Stack
 
