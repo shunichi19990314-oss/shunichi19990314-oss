@@ -41,6 +41,7 @@ const nocloud = {
 - 🖼️ **[Browser Image Tools](https://github.com/shunichi19990314-oss/browser-image-tools)** — Convert, resize and compress images entirely in the browser (PNG/JPEG/WebP, batch processing, EXIF stripping)
 - 🎹 **[Web MIDI Monitor](https://github.com/shunichi19990314-oss/web-midi-monitor)** — Inspect MIDI devices live in the browser (Web MIDI API). Live event log, playable keyboard, test messages, JSON/CSV export, built-in simulator
 - 🎮 **[Web HID Explorer](https://github.com/shunichi19990314-oss/web-hid-explorer)** — Inspect HID devices live in the browser (WebHID API). Collections explorer, live input report log, send output/feature reports, built-in simulator
+- 🔌 **[WebUSB Explorer](https://github.com/shunichi19990314-oss/web-usb-explorer)** — Inspect USB devices, descriptors and endpoints live in the browser (WebUSB API). Configuration tree, transfer tests, JSON/CSV export, built-in simulator
 
 ## 🛠 Tech Stack
 
