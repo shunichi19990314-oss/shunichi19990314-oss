@@ -28,6 +28,8 @@ const nocloud = {
 ## 🚀 Projects
 
 - 🔊 **[OpenSCQ30 Web](https://github.com/shunichi19990314-oss/openscq30-web)** — A port of the OpenSCQ30 desktop equalizer to the browser. Talks Bluetooth RFCOMM directly over Web Serial to control the Soundcore P30i (A3959)
+- 🎬 **[YouTube Downloader](https://github.com/shunichi19990314-oss/youtube-downloader)** - Self-hosted YouTube downloader powered by yt-dlp (FastAPI)
+- 📺 **[WeTube](https://github.com/shunichi19990314-oss/wetube)** - Self-hosted YouTube client with search, Shorts and live chat
 - 🔌 **[Web Serial Console](https://github.com/shunichi19990314-oss/web-serial-console)** — A serial terminal that runs in your browser. Connects to Arduino / ESP32 / Bluetooth SPP via the Web Serial API, with hex/ASCII views, macros, log export, and a built-in simulator
 - 📊 **[X Trends Dashboard](https://github.com/shunichi19990314-oss/x-trends)** — Visualizes X (Twitter) trends by region (FastAPI + SQLite), with history, trend charts, region comparison, and keyword notifications
 - 📑 **[Local PDF Toolkit](https://github.com/shunichi19990314-oss/local-pdf-toolkit)** — A PDF editor that runs entirely in your browser. Merge, extract, delete, and rotate pages with zero uploads (pdf-lib + pdf.js, offline-capable PWA)
