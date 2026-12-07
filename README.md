@@ -37,6 +37,7 @@ const nocloud = {
 - 🎮 **[Sky Cores](https://github.com/shunichi19990314-oss/blockhaven-wildcraft)** — A 3D platformer built with three.js + Rapier. Run, jump, and dash across floating islands, collect energy cores, and dodge patrol drones
 - 🔵 **[Web Bluetooth Scanner](https://github.com/shunichi19990314-oss/web-bluetooth-scanner)** — Scan, inspect and log nearby BLE devices entirely in the browser with the Web Bluetooth API. GATT service explorer, JSON/CSV export, built-in simulator
 - 📡 **[WebRTC Diagnostics](https://github.com/shunichi19990314-oss/webrtc-diagnostics)** — Browser-based WebRTC diagnostics (ICE/NAT estimate, loopback getStats, data-channel latency & throughput) — a successor to test.webrtc.org
+- 📈 **[Serial Plotter](https://github.com/shunichi19990314-oss/serial-plotter)** — Plot live serial data in the browser (Web Serial API). Multi-channel charts for Arduino / ESP32 sensors, CSV export, built-in simulator
 - 🖼️ **[Browser Image Tools](https://github.com/shunichi19990314-oss/browser-image-tools)** — Convert, resize and compress images entirely in the browser (PNG/JPEG/WebP, batch processing, EXIF stripping)
 
 ## 🛠 Tech Stack
