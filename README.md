@@ -42,8 +42,9 @@ const nocloud = {
 - 🎹 **[Web MIDI Monitor](https://github.com/shunichi19990314-oss/web-midi-monitor)** — Inspect MIDI devices live in the browser (Web MIDI API). Live event log, playable keyboard, test messages, JSON/CSV export, built-in simulator
 - 🎮 **[Web HID Explorer](https://github.com/shunichi19990314-oss/web-hid-explorer)** — Inspect HID devices live in the browser (WebHID API). Collections explorer, live input report log, send output/feature reports, built-in simulator
 - 🎚️ **[Web Audio Scope](https://github.com/shunichi19990314-oss/web-audio-scope)** — Oscilloscope & spectrum analyzer that runs entirely in the browser (Web Audio API). Microphone or built-in oscillator, live measurements, WAV/CSV export
-- 🔌 **[WebUSB Explorer](https://github.com/shunichi19990314-oss/web-usb-explorer)**
-- 🎮 **[Web Gamepad Tester](https://github.com/shunichi19990314-oss/web-gamepad-tester)** — Test any gamepad in your browser (Gamepad API). Live buttons, stick deflection with deadzone calibration, rumble test, input recording, JSON/CSV export, built-in simulator — Inspect USB devices, descriptors and endpoints live in the browser (WebUSB API). Configuration tree, transfer tests, JSON/CSV export, built-in simulator
+- 🔌 **[WebUSB Explorer](https://github.com/shunichi19990314-oss/web-usb-explorer)** — Inspect USB devices, descriptors and endpoints live in the browser (WebUSB API). Configuration tree, transfer tests, JSON/CSV export, built-in simulator
+- 🎮 **[Web Gamepad Tester](https://github.com/shunichi19990314-oss/web-gamepad-tester)** — Test any gamepad in your browser (Gamepad API). Live buttons, stick deflection with deadzone calibration, rumble test, input recording, JSON/CSV export, built-in simulator
+- ⌨️ **[Web Keyboard Tester](https://github.com/shunichi19990314-oss/web-keyboard-tester)** — Test any keyboard in your browser. Key coverage map, rollover & ghosting detection, input latency and hold-time measurement, JSON/CSV export, built-in simulator
 
 ## 🛠 Tech Stack
 
