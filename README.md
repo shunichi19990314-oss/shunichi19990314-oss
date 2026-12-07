@@ -39,6 +39,7 @@ const nocloud = {
 - 📡 **[WebRTC Diagnostics](https://github.com/shunichi19990314-oss/webrtc-diagnostics)** — Browser-based WebRTC diagnostics (ICE/NAT estimate, loopback getStats, data-channel latency & throughput) — a successor to test.webrtc.org
 - 📈 **[Serial Plotter](https://github.com/shunichi19990314-oss/serial-plotter)** — Plot live serial data in the browser (Web Serial API). Multi-channel charts for Arduino / ESP32 sensors, CSV export, built-in simulator
 - 🖼️ **[Browser Image Tools](https://github.com/shunichi19990314-oss/browser-image-tools)** — Convert, resize and compress images entirely in the browser (PNG/JPEG/WebP, batch processing, EXIF stripping)
+- 🎹 **[Web MIDI Monitor](https://github.com/shunichi19990314-oss/web-midi-monitor)** — Inspect MIDI devices live in the browser (Web MIDI API). Live event log, playable keyboard, test messages, JSON/CSV export, built-in simulator
 
 ## 🛠 Tech Stack
 
