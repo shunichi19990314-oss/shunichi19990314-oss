@@ -46,6 +46,7 @@ const nocloud = {
 - 🎮 **[Web Gamepad Tester](https://github.com/shunichi19990314-oss/web-gamepad-tester)** — Test any gamepad in your browser (Gamepad API). Live buttons, stick deflection with deadzone calibration, rumble test, input recording, JSON/CSV export, built-in simulator
 - ⌨️ **[Web Keyboard Tester](https://github.com/shunichi19990314-oss/web-keyboard-tester)** — Test any keyboard in your browser. Key coverage map, rollover & ghosting detection, input latency and hold-time measurement, JSON/CSV export, built-in simulator
 - 🎥 **[Web Camera Tester](https://github.com/shunichi19990314-oss/web-camera-tester)** — Test your webcam & microphone in the browser (getUserMedia). Real resolution, live FPS & jitter, mic level in dBFS, snapshot, JSON/CSV report, built-in simulator
+- 📱 **[Web Sensor Tester](https://github.com/shunichi19990314-oss/web-sensor-tester)** — Test your device's sensors in the browser (Generic Sensor API). Accelerometer, gyroscope, magnetometer & ambient light, live charts, CSV/JSON export, built-in simulator
 
 ## 🛠 Tech Stack
 
