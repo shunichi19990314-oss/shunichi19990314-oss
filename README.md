@@ -47,6 +47,7 @@ const nocloud = {
 - ⌨️ **[Web Keyboard Tester](https://github.com/shunichi19990314-oss/web-keyboard-tester)** — Test any keyboard in your browser. Key coverage map, rollover & ghosting detection, input latency and hold-time measurement, JSON/CSV export, built-in simulator
 - 🎥 **[Web Camera Tester](https://github.com/shunichi19990314-oss/web-camera-tester)** — Test your webcam & microphone in the browser (getUserMedia). Real resolution, live FPS & jitter, mic level in dBFS, snapshot, JSON/CSV report, built-in simulator
 - 📱 **[Web Sensor Tester](https://github.com/shunichi19990314-oss/web-sensor-tester)** — Test your device's sensors in the browser (Generic Sensor API). Accelerometer, gyroscope, magnetometer & ambient light, live charts, CSV/JSON export, built-in simulator
+- 🧾 **[Split Bill](https://github.com/shunichi19990314-oss/split-bill)** — Split group expenses fairly in your browser. Add people and expenses, get the simplest who-pays-whom plan — no sign-up, no install, data stays on your device
 
 ## 🛠 Tech Stack
 
