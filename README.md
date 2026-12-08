@@ -51,6 +51,7 @@ const nocloud = {
 - ⚡ **[WebGPU Compute Lab](https://github.com/shunichi19990314-oss/webgpu-compute-lab)** — Run real GPU compute shaders in your browser (WebGPU/WGSL). CPU-vs-GPU matrix multiply benchmark with result verification and GPU image filters — no server, no build step, no uploads
 - 🎬 **[WebCodecs Video Studio](https://github.com/shunichi19990314-oss/webcodecs-video-studio)** — Edit video entirely in your browser with the WebCodecs API. Trim, speed, filters and WebM export with a hand-written EBML muxer — no server, no upload
 - 📦 **[Browser APK Lab](https://github.com/shunichi19990314-oss/browser-apk-lab)** — Inspect APKs entirely in your browser: decode binary AndroidManifest.xml, inspect DEX and disassemble Dalvik bytecode with hand-written parsers — no server, no upload. Built toward NekoDroid-style in-browser Android
+- 🔄 **[CRDT Notes](https://github.com/shunichi19990314-oss/crdt-notes)** — Local-first collaborative notes with a from-scratch RGA text CRDT. Multi-tab sync over BroadcastChannel, offline editing with merge — no server, no account
 
 ## 🛠 Tech Stack
 
