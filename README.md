@@ -60,6 +60,7 @@ const nocloud = {
 - ✋ **[MediaPipe Hand Lab](https://github.com/shunichi19990314-oss/mediapipe-hand-lab)** — Real-time hand tracking & gesture recognition in your browser (MediaPipe Hand Landmarker): 21-point skeleton, from-scratch gesture classifier, pinch detection, plus a built-in simulator fallback so the demo never goes blank
 - 🖼️ **[Browser AI Vision](https://github.com/shunichi19990314-oss/browser-ai-vision)** — On-device image classification in your browser: a real ResNet-50 neural network running locally via Transformers.js + ONNX Runtime Web — no server, no upload, with an offline fallback so the demo never goes blank
 - 🎙️ **[Browser AI Speech](https://github.com/shunichi19990314-oss/browser-ai-speech)** — On-device speech recognition + synthesis in your browser: a real Whisper model transcribes your voice locally via Transformers.js, then the Speech Synthesis API reads it back — no server, no upload, with a Web Speech fallback so the demo never goes blank
+- 💬 **[Browser AI Text](https://github.com/shunichi19990314-oss/browser-ai-text)** — On-device text generation in your browser: a real 135M-parameter LLM (SmolLM2) chats locally via Transformers.js, with streaming replies, 6 assistant styles and sampling controls — no server, no upload, with a demo mode fallback so the demo never goes blank
 
 ## 🛠 Tech Stack
 
