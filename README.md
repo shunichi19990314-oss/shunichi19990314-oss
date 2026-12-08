@@ -49,6 +49,7 @@ const nocloud = {
 - 📱 **[Web Sensor Tester](https://github.com/shunichi19990314-oss/web-sensor-tester)** — Test your device's sensors in the browser (Generic Sensor API). Accelerometer, gyroscope, magnetometer & ambient light, live charts, CSV/JSON export, built-in simulator
 - 🧾 **[Split Bill](https://github.com/shunichi19990314-oss/split-bill)** — Split group expenses fairly in your browser. Add people and expenses, get the simplest who-pays-whom plan — no sign-up, no install, data stays on your device
 - ⚡ **[WebGPU Compute Lab](https://github.com/shunichi19990314-oss/webgpu-compute-lab)** — Run real GPU compute shaders in your browser (WebGPU/WGSL). CPU-vs-GPU matrix multiply benchmark with result verification and GPU image filters — no server, no build step, no uploads
+- 🎬 **[WebCodecs Video Studio](https://github.com/shunichi19990314-oss/webcodecs-video-studio)** — Edit video entirely in your browser with the WebCodecs API. Trim, speed, filters and WebM export with a hand-written EBML muxer — no server, no upload
 
 ## 🛠 Tech Stack
 
