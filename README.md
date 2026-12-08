@@ -55,6 +55,7 @@ const nocloud = {
 - 📤 **[WebRTC File Share](https://github.com/shunichi19990314-oss/webrtc-file-share)** — Send files directly between two browsers over WebRTC DataChannel. Manual copy-paste signaling, chunked transfer with SHA-256 verification, in-page loopback demo — no server, no upload
 - 🔑 **[Passkey Lab](https://github.com/shunichi19990314-oss/passkey-lab)** — WebAuthn / passkey lab that runs entirely in your browser: register, authenticate and verify the signature locally with WebCrypto — hand-written CBOR parser, COSE → JWK, plus a virtual authenticator simulator — no server, no backend
 - 🗂️ **[OPFS Workbench](https://github.com/shunichi19990314-oss/opfs-workbench)** — A local-first file workbench that lives entirely in your browser's Origin Private File System: file manager, multi-tab code editor, full-text search and ZIP export with a hand-written ZIP writer — no server, no upload, real persistence
+- 🧩 **[Wasm Handcrafted Lab](https://github.com/shunichi19990314-oss/wasm-handcrafted-lab)** — Hand-assemble real WebAssembly modules in the browser: LEB128, sections and opcodes written by hand in pure JavaScript — fib, Mandelbrot, linear-memory sum and a module inspector, no toolchain, no compiler
 
 ## 🛠 Tech Stack
 
