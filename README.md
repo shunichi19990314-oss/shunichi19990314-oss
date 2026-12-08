@@ -53,6 +53,7 @@ const nocloud = {
 - 📦 **[Browser APK Lab](https://github.com/shunichi19990314-oss/browser-apk-lab)** — Inspect APKs entirely in your browser: decode binary AndroidManifest.xml, inspect DEX and disassemble Dalvik bytecode with hand-written parsers — no server, no upload. Built toward NekoDroid-style in-browser Android
 - 🔄 **[CRDT Notes](https://github.com/shunichi19990314-oss/crdt-notes)** — Local-first collaborative notes with a from-scratch RGA text CRDT. Multi-tab sync over BroadcastChannel, offline editing with merge — no server, no account
 - 📤 **[WebRTC File Share](https://github.com/shunichi19990314-oss/webrtc-file-share)** — Send files directly between two browsers over WebRTC DataChannel. Manual copy-paste signaling, chunked transfer with SHA-256 verification, in-page loopback demo — no server, no upload
+- 🗂️ **[OPFS Workbench](https://github.com/shunichi19990314-oss/opfs-workbench)** — A local-first file workbench that lives entirely in your browser's Origin Private File System: file manager, multi-tab code editor, full-text search and ZIP export with a hand-written ZIP writer — no server, no upload, real persistence
 
 ## 🛠 Tech Stack
 
