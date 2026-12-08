@@ -52,6 +52,7 @@ const nocloud = {
 - 🎬 **[WebCodecs Video Studio](https://github.com/shunichi19990314-oss/webcodecs-video-studio)** — Edit video entirely in your browser with the WebCodecs API. Trim, speed, filters and WebM export with a hand-written EBML muxer — no server, no upload
 - 📦 **[Browser APK Lab](https://github.com/shunichi19990314-oss/browser-apk-lab)** — Inspect APKs entirely in your browser: decode binary AndroidManifest.xml, inspect DEX and disassemble Dalvik bytecode with hand-written parsers — no server, no upload. Built toward NekoDroid-style in-browser Android
 - 🔄 **[CRDT Notes](https://github.com/shunichi19990314-oss/crdt-notes)** — Local-first collaborative notes with a from-scratch RGA text CRDT. Multi-tab sync over BroadcastChannel, offline editing with merge — no server, no account
+- 📤 **[WebRTC File Share](https://github.com/shunichi19990314-oss/webrtc-file-share)** — Send files directly between two browsers over WebRTC DataChannel. Manual copy-paste signaling, chunked transfer with SHA-256 verification, in-page loopback demo — no server, no upload
 
 ## 🛠 Tech Stack
 
