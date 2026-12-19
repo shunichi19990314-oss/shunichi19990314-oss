@@ -6,7 +6,7 @@ I build browser-native tools with modern Web APIs — and maintain them in the o
 
 ### 🔊 [OpenSCQ30 Web](https://github.com/shunichi19990314-oss/openscq30-web) — maintainer
 
-Configure **Soundcore P30i (A3959)** earbuds entirely from the browser. An unofficial port of [OpenSCQ30](https://github.com/Oppzippy/OpenSCQ30) that speaks Bluetooth Classic **RFCOMM** through the **Web Serial API**: EQ, ANC, tap controls, multipoint, and device info with **no install and no backend** — usable on ChromeOS and anywhere you cannot install the desktop app.
+Configure your earbuds entirely from the browser. An unofficial port of [OpenSCQ30](https://github.com/Oppzippy/OpenSCQ30) that speaks Bluetooth Classic **RFCOMM** through the **Web Serial API**: EQ, ANC, tap controls, multipoint, and device info with **no install and no backend** — usable on ChromeOS and anywhere you cannot install the desktop app.
 
 - ▶ [Live demo](https://shunichi19990314-oss.github.io/openscq30-web/) (Chrome/Edge, pair earbuds first)
 - 📦 [Releases](https://github.com/shunichi19990314-oss/openscq30-web/releases) · 🗺 [Roadmap issues](https://github.com/shunichi19990314-oss/openscq30-web/labels/roadmap) · 💬 [Discussions](https://github.com/shunichi19990314-oss/openscq30-web/discussions)
