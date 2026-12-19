@@ -20,7 +20,7 @@ Contributions welcome — device-support testers especially. See [CONTRIBUTING](
 - 🐧 **[NekoDroid](https://github.com/shunichi19990314-oss/NekoDroid)** — browser-native Android emulator in WebAssembly (Rust)
 - 🔌 **[Web Serial Console](https://github.com/shunichi19990314-oss/web-serial-console)** — serial terminal for Arduino/ESP32/Bluetooth SPP in the browser
 - 📑 **[Local PDF Toolkit](https://github.com/shunichi19990314-oss/local-pdf-toolkit)** — merge/split/rotate PDFs 100% client-side, offline PWA
-- 🎬 **[WeTube](https://github.com/shunichi19990314-oss/wetube)** — self-hosted YouTube-style web client (Node SSR)
+- 🌃 **[NEO TOKYO](https://github.com/shunichi19990314-oss/cyberpunk-3d-map-walkable)** — walkable first-person neon 3D city in the browser (React + Three.js)
 
 ## Focus
 
