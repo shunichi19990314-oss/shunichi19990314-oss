@@ -1,29 +1,23 @@
 # okano-oss
 
-I build browser-native tools with modern Web APIs — and maintain them in the open.
+Hi, I'm Okano from Japan. I mostly build things that run in the browser, because I like not having to install anything.
 
-## Flagship project
+## What I'm working on
 
-### 🔊 [OpenSCQ30 Web](https://github.com/shunichi19990314-oss/openscq30-web) — maintainer
+**[OpenSCQ30 Web](https://github.com/shunichi19990314-oss/openscq30-web)** is the main one. It's a browser version of [OpenSCQ30](https://github.com/Oppzippy/OpenSCQ30) for configuring earbuds (EQ, ANC, tap controls, multipoint). The desktop app talks Bluetooth Classic RFCOMM, so instead of Web Bluetooth I used the Web Serial API to speak the same protocol. Works on Chrome/Edge, including ChromeOS where you can't install the desktop app.
 
-Configure your earbuds entirely from the browser. An unofficial port of [OpenSCQ30](https://github.com/Oppzippy/OpenSCQ30) that speaks Bluetooth Classic **RFCOMM** through the **Web Serial API**: EQ, ANC, tap controls, multipoint, and device info with **no install and no backend** — usable on ChromeOS and anywhere you cannot install the desktop app.
+- Demo: https://shunichi19990314-oss.github.io/openscq30-web/ (pair your earbuds first)
+- If your model isn't supported yet, a compatibility report from the device screen helps a lot. There's a button that copies one without your serial number.
 
-- ▶ [Live demo](https://shunichi19990314-oss.github.io/openscq30-web/) (Chrome/Edge, pair earbuds first)
-- 📦 [Releases](https://github.com/shunichi19990314-oss/openscq30-web/releases) · 🗺 [Roadmap issues](https://github.com/shunichi19990314-oss/openscq30-web/labels/roadmap) · 💬 [Discussions](https://github.com/shunichi19990314-oss/openscq30-web/discussions)
-- GPL-3.0 · TypeScript/React · CI + tests · Japanese/English docs and UI
+## Other things here
 
-Contributions welcome — device-support testers especially. See [CONTRIBUTING](https://github.com/shunichi19990314-oss/openscq30-web/blob/main/CONTRIBUTING.md).
+- [OpenNOW Web](https://github.com/shunichi19990314-oss/OpenNOW-web) — cloud gaming client in the browser (WebRTC)
+- [NekoDroid](https://github.com/shunichi19990314-oss/NekoDroid) — Android emulator in WebAssembly, still rough
+- [Web Serial Console](https://github.com/shunichi19990314-oss/web-serial-console) — serial terminal for Arduino/ESP32/Bluetooth SPP
+- [Local PDF Toolkit](https://github.com/shunichi19990314-oss/local-pdf-toolkit) — merge/split/compress PDFs, everything stays on your machine
+- [TabSpirit](https://github.com/shunichi19990314-oss/tabspirit) — an AI agent that lives in a browser tab, bring your own API key
+- [NEO TOKYO](https://github.com/shunichi19990314-oss/cyberpunk-3d-map-walkable) — a neon city you can walk around in (Three.js)
 
-## Other projects
+Mostly TypeScript. Docs and UI in English and Japanese where I can manage it.
 
-- 🎮 **[OpenNOW Web](https://github.com/shunichi19990314-oss/OpenNOW-web)** — browser-native cloud gaming client (WebRTC, no Electron)
-- 🐧 **[NekoDroid](https://github.com/shunichi19990314-oss/NekoDroid)** — browser-native Android emulator in WebAssembly (Rust)
-- 🔌 **[Web Serial Console](https://github.com/shunichi19990314-oss/web-serial-console)** — serial terminal for Arduino/ESP32/Bluetooth SPP in the browser
-- 📑 **[Local PDF Toolkit](https://github.com/shunichi19990314-oss/local-pdf-toolkit)** — merge/split/rotate PDFs 100% client-side, offline PWA
-- 🌃 **[NEO TOKYO](https://github.com/shunichi19990314-oss/cyberpunk-3d-map-walkable)** — walkable first-person neon 3D city in the browser (React + Three.js)
-
-## Focus
-
-`Web Serial` · `Bluetooth RFCOMM` · `WebRTC` · `WebAssembly` · `PWA` · `TypeScript` · `self-hosted tools`
-
-I review pull requests, triage issues, and cut releases for the projects above. Bug reports, compatibility reports, and documentation fixes are all appreciated.
+Issues and PRs are welcome. Device reports for OpenSCQ30 Web especially.
